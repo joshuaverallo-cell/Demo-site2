@@ -1,0 +1,68 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlantic Wave Surf School | Surf &amp; SUP Lessons in Hayle, Cornwall</title>
+  <style>
+    :root {
+      --ocean: #0284c7;
+      --deep: #0c4a6e;
+      --sun: #facc15;
+      --bg: #f0f9ff;
+      --white: #ffffff;
+      --text: #0f172a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { background: var(--deep); color: var(--white); padding: 18px 6%; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-weight: 900; font-size: 1.2rem; }
+    .btn { background: var(--sun); color: var(--text); padding: 12px 24px; border-radius: 99px; font-weight: 800; text-decoration: none; display: inline-block; }
+    .hero { background: linear-gradient(135deg, var(--deep), var(--ocean)); color: var(--white); text-align: center; padding: 90px 6%; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.3rem); margin-bottom: 14px; font-weight: 900; }
+    .hero p { max-width: 600px; margin: 0 auto 28px; font-size: 1.1rem; opacity: 0.95; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 70px 6%; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .card { background: var(--white); padding: 30px; border-radius: 16px; box-shadow: 0 10px 25px rgba(2, 132, 199, 0.1); }
+    .card h3 { color: var(--deep); margin-bottom: 10px; }
+    .price { display: inline-block; margin-top: 14px; font-weight: 800; color: var(--ocean); font-size: 1.1rem; }
+    footer { background: var(--deep); color: var(--white); text-align: center; padding: 30px 6%; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🦈 ATLANTIC WAVE SURF</div>
+    <a href="#lessons" class="btn">Book a Wave</a>
+  </header>
+
+  <div class="hero">
+    <h1>Learn to Surf on Hayle's Best Golden Beach</h1>
+    <p>ISA-qualified surf coaches, warm winter wetsuits included, and small group sessions for beginners and improvers.</p>
+    <a href="#lessons" class="btn">See Lesson Prices</a>
+  </div>
+
+  <div class="container" id="lessons">
+    <div class="grid">
+      <div class="card">
+        <h3>🏄 Beginner Group Surf</h3>
+        <p>2-hour session covering pop-ups, ocean safety, and catching your first clean green waves. All gear included.</p>
+        <div class="price">£40 per person</div>
+      </div>
+      <div class="card">
+        <h3>⚡ 1-to-1 Private Coaching</h3>
+        <p>Fast-track your turns, duck-diving, and wave selection with dedicated video analysis on Hayle Towans.</p>
+        <div class="price">£85 per session</div>
+      </div>
+      <div class="card">
+        <h3>👨‍👩‍👧‍👦 Family Surf Package</h3>
+        <p>Private instructor for up to 5 family members—customised to every skill level and age.</p>
+        <div class="price">£160 per family</div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2027 Atlantic Wave Surf School &bull; Hayle Towans, Cornwall</p>
+  </footer>
+</body>
+</html>
