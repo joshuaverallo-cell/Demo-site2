@@ -1,68 +1,111 @@
-DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Atlantic Wave Surf School | Surf &amp; SUP Lessons in Hayle, Cornwall</title>
+  <title>Hayle Surf Life Saving | Surf, Safety & Community</title>
   <style>
     :root {
-      --ocean: #0284c7;
-      --deep: #0c4a6e;
-      --sun: #facc15;
-      --bg: #f0f9ff;
+      --blue: #006bb6;
+      --dark-blue: #003b64;
+      --light-blue: #eaf7ff;
+      --yellow: #ffd43b;
       --white: #ffffff;
-      --text: #0f172a;
+      --dark: #10202d;
+      --grey: #64748b;
+      --light: #f5f9fc;
+      --radius: 18px;
+      --shadow: 0 12px 35px rgba(0, 59, 100, 0.12);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    header { background: var(--deep); color: var(--white); padding: 18px 6%; display: flex; justify-content: space-between; align-items: center; }
-    .logo { font-weight: 900; font-size: 1.2rem; }
-    .btn { background: var(--sun); color: var(--text); padding: 12px 24px; border-radius: 99px; font-weight: 800; text-decoration: none; display: inline-block; }
-    .hero { background: linear-gradient(135deg, var(--deep), var(--ocean)); color: var(--white); text-align: center; padding: 90px 6%; }
-    .hero h1 { font-size: clamp(2rem, 5vw, 3.3rem); margin-bottom: 14px; font-weight: 900; }
-    .hero p { max-width: 600px; margin: 0 auto 28px; font-size: 1.1rem; opacity: 0.95; }
-    .container { max-width: 1100px; margin: 0 auto; padding: 70px 6%; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
-    .card { background: var(--white); padding: 30px; border-radius: 16px; box-shadow: 0 10px 25px rgba(2, 132, 199, 0.1); }
-    .card h3 { color: var(--deep); margin-bottom: 10px; }
-    .price { display: inline-block; margin-top: 14px; font-weight: 800; color: var(--ocean); font-size: 1.1rem; }
-    footer { background: var(--deep); color: var(--white); text-align: center; padding: 30px 6%; font-size: 0.9rem; }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: var(--dark); background: var(--white); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    header { background: var(--dark-blue); color: var(--white); padding: 18px 6%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+    .logo { font-weight: 800; font-size: 1.2rem; display: flex; align-items: center; gap: 10px; }
+    .badge { background: var(--yellow); color: var(--dark); padding: 4px 10px; border-radius: 99px; font-size: 0.75rem; font-weight: 800; }
+    nav { display: flex; gap: 22px; font-weight: 600; font-size: 0.95rem; }
+    .hero { background: linear-gradient(135deg, var(--dark-blue), var(--blue)); color: var(--white); padding: 75px 6%; text-align: center; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.3rem); font-weight: 900; margin-bottom: 16px; line-height: 1.15; }
+    .hero p { max-width: 650px; margin: 0 auto 24px; font-size: 1.15rem; opacity: 0.92; }
+    .hero-img { width: 100%; max-width: 850px; border-radius: 18px; margin: 24px auto 30px; display: block; box-shadow: 0 14px 35px rgba(0,0,0,0.3); border: 4px solid rgba(255,255,255,0.2); }
+    .btn { display: inline-block; background: var(--yellow); color: var(--dark); padding: 15px 30px; border-radius: 99px; font-weight: 800; font-size: 1rem; box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+    section { padding: 75px 6%; max-width: 1150px; margin: 0 auto; }
+    .section-title { text-align: center; font-size: 2rem; font-weight: 800; color: var(--dark-blue); margin-bottom: 12px; }
+    .section-sub { text-align: center; color: var(--grey); max-width: 600px; margin: 0 auto 45px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 26px; }
+    .card { background: var(--light); padding: 32px; border-radius: var(--radius); box-shadow: var(--shadow); border-top: 5px solid var(--blue); }
+    .card h3 { color: var(--dark-blue); font-size: 1.3rem; margin-bottom: 10px; }
+    .card p { color: var(--grey); font-size: 0.98rem; }
+    .cta-box { background: var(--light-blue); border-radius: var(--radius); padding: 55px 6%; text-align: center; margin: 20px 6% 70px; }
+    .cta-box h2 { color: var(--dark-blue); font-size: 2rem; margin-bottom: 12px; }
+    .cta-box p { color: var(--grey); max-width: 550px; margin: 0 auto 26px; }
+    footer { background: var(--dark); color: var(--white); text-align: center; padding: 35px 6%; font-size: 0.9rem; }
   </style>
 </head>
 <body>
   <header>
-    <div class="logo">🦈 ATLANTIC WAVE SURF</div>
-    <a href="#lessons" class="btn">Book a Wave</a>
+    <div class="logo">🌊 Hayle Surf Life Saving <span class="badge">CORNWALL</span></div>
+    <nav>
+      <a href="#programs">Programs</a>
+      <a href="#safety">Beach Safety</a>
+      <a href="#join">Join Us</a>
+    </nav>
   </header>
 
   <div class="hero">
-    <h1>Learn to Surf on Hayle's Best Golden Beach</h1>
-    <p>ISA-qualified surf coaches, warm winter wetsuits included, and small group sessions for beginners and improvers.</p>
-    <a href="#lessons" class="btn">See Lesson Prices</a>
+    <h1>Surf Skills, Ocean Safety &amp; Coastal Community</h1>
+    <p>Training the next generation of lifesavers on Hayle Beach through confidence in the surf, fitness, and teamwork.</p>
+    <img src="CB8346B2-8BC5-414B-AFC9-398E21C906F7.png" alt="Hayle Surf Life Saving Club" class="hero-img" />
+    <a href="#join" class="btn">Join a Training Session</a>
   </div>
 
-  <div class="container" id="lessons">
+  <section id="programs">
+    <h2 class="section-title">Our Training Programs</h2>
+    <p class="section-sub">Structured ocean coaching for Nippers, Youth, and Masters across Hayle Bay.</p>
     <div class="grid">
       <div class="card">
-        <h3>🏄 Beginner Group Surf</h3>
-        <p>2-hour session covering pop-ups, ocean safety, and catching your first clean green waves. All gear included.</p>
-        <div class="price">£40 per person</div>
+        <h3>🏄‍♂️ Nippers (Ages 7–13)</h3>
+        <p>Fun, safe surf awareness, board paddling, beach sprints, and essential rip-current education every weekend.</p>
       </div>
       <div class="card">
-        <h3>⚡ 1-to-1 Private Coaching</h3>
-        <p>Fast-track your turns, duck-diving, and wave selection with dedicated video analysis on Hayle Towans.</p>
-        <div class="price">£85 per session</div>
+        <h3>🛟 Youth Lifesavers (14–17)</h3>
+        <p>Earn nationally recognised Surf Lifesaving qualifications, first aid skills, and rescue board techniques.</p>
       </div>
       <div class="card">
-        <h3>👨‍👩‍👧‍👦 Family Surf Package</h3>
-        <p>Private instructor for up to 5 family members—customised to every skill level and age.</p>
-        <div class="price">£160 per family</div>
+        <h3>🌊 Open Water &amp; Masters</h3>
+        <p>Year-round ocean swim sessions, ski paddling, and fitness training alongside an active coastal community.</p>
       </div>
     </div>
+  </section>
+
+  <section id="safety">
+    <h2 class="section-title">Hayle Beach Safety Tips</h2>
+    <p class="section-sub">Always check tide times and surf conditions before entering the water at Hayle Towans.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>🚩 Swim Between the Flags</h3>
+        <p>Always enter the water in areas patrolled by RNLI lifeguards between the red and yellow flags.</p>
+      </div>
+      <div class="card">
+        <h3>🌀 Know Rip Currents</h3>
+        <p>If caught in a rip, stay calm, float on your back, and swim parallel to the shore—never fight against it.</p>
+      </div>
+      <div class="card">
+        <h3>⏱️ Check the Tide</h3>
+        <p>Hayle Estuary has strong tidal flows—always check local tide tables before paddling near the river mouth.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-box" id="join">
+    <h2>Ready to Hit the Waves?</h2>
+    <p>Come down to Hayle Beach for a taster session or get in touch with our club captains to find your group.</p>
+    <a href="mailto:info@haylesurflifesaving.org.uk" class="btn">Contact Hayle SLSC</a>
   </div>
 
   <footer>
-    <p>&copy; 2027 Atlantic Wave Surf School &bull; Hayle Towans, Cornwall</p>
+    <p>&copy; 2027 Hayle Surf Life Saving Club &bull; Hayle, Cornwall, UK</p>
   </footer>
 </body>
 </html>
